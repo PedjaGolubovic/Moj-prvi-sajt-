@@ -1,0 +1,660 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background-image: url("../images/background.avif");
+    background-size: cover;
+}
+
+/* HEADER HEADER HEADER */
+
+.navbar{
+    display: flex;
+    height: 10vh;
+    background-color: blue;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.img-logo{
+    width: 100px;
+}
+
+.img-cart{
+    width: 40px;
+}
+
+.img-login{
+    width: 40px;
+}
+
+li{
+    display: inline-block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li a{
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    margin-left: 25px;
+}
+
+li a:hover{
+    color: black;
+}
+
+.sale{
+    color: red;
+}
+
+.sale:hover{
+    color: rgba(255, 0, 0, 0.743);
+}
+
+.search-bar{
+    width: 250px;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid black;
+    font-size: 16px;
+}
+
+.search-bar::placeholder{
+    padding-left: 10px;
+}
+
+.button-cart-login{
+    background-color: transparent;
+    border: none;
+    margin-right: 15px;
+}
+
+@media screen and (max-width: 940px) {
+    .primary-nav{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 505px) {
+    .search-bar{
+        width: 100px;
+    }
+
+}
+
+/* FOOTER FOOTER FOOTER */
+
+footer{
+    width: 100%;
+    position: absolute;
+    border-bottom: 0;
+}
+
+.footercontainer{
+    background-color: blue;
+    padding: 4rem 0 2rem 0;
+}
+
+.footer{
+    width: 80%;
+    height: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+
+.footer-heading{
+    display: flex;
+    flex-direction: column;
+    margin-right: 4rem;
+}
+
+.footer-heading h2{
+    margin-bottom: 2rem;
+}
+
+.footer-heading a{
+    color: white;
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+}
+
+.footer-heading a:hover{
+    color: black;
+    transition: 0.3s ease-out;
+}
+
+.footer-email-form h2{
+    margin-bottom: 2rem;
+}
+
+#footer-email{
+    width: 250px;
+    height: 40px;
+    border-radius: 4px;
+    outline: none;
+    border: none;
+    padding-left: 0.5rem;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+#footer-email::placeholder{
+    color: silver;
+}
+
+#footer-email-btn{
+    width: 100px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: black;
+    outline: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+}
+
+#footer-email-btn:hover{
+    cursor: pointer;
+    background-color: red;
+    transition: all 0.4s ease-out;
+}
+
+@media screen and (max-width: 480px) {
+    .footer{
+        flex-direction: column;
+     }
+}
+
+/* INDEX INDEX INDEX */
+
+.sidebar{
+    height: 720px;
+    color: white;
+    margin-top: 30px;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.sidebar ol,.sidebar ul{
+    padding-left: 20px;
+}
+
+.sidebar label{
+    font-size: 14px;
+    word-break: break-word;
+}
+
+h2{
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+.pagecontent{
+    padding: 30px 15px;
+}
+
+.lifilter{
+    margin-left: 10px;
+}
+
+.buttonfilters{
+    background-color: white;
+    color: black;
+    width: 130px;
+    height: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+
+.buttonfilters:hover{
+    cursor: pointer;
+    background-color: red;
+    transition: all 0.4s ease-out;
+}
+
+.slikemainpage{
+    margin-top: 0;
+}
+
+.product-card{
+    height: 320px;
+    border: 2px solid silver;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.product-card p{
+    margin: 5px 0;
+    word-wrap: break-word;
+}
+
+.slikabutton:hover{
+    cursor: pointer;
+    background-color: red;
+    transition: all 0.4s ease-out;
+}
+
+.slikavelicina{
+    border-radius: 10px;
+    margin-left: 8px;
+    margin-top: 8px;
+    width: 200px;
+}
+
+p{
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+@media (min-width: 768px){
+    h2{ font-size: 1.6rem; }
+    .price{ font-size: 1.4rem; }
+    .btn, button{ font-size: 1.1rem; }
+}
+
+@media (min-width: 1024px){
+    h2{ font-size: 1.8rem; }
+    .buttonfilters .button-cart-login{ font-size: 1rem; }
+}
+
+@media (max-width: 700px){
+    .search-bar{ width: 140px; }
+}
+
+
+@media (max-width: 890px){
+    .sidebar{ display: none; }
+}
+
+@media (max-width: 940px){
+    .primary-nav{ display: none; }
+}
+
+/* CHECKOUT CHECKOUT CHECKOUT */
+
+p{
+    margin-left: 20%;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.firstname{
+    width: 170px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+
+.lastname{
+    width: 170px;
+    height: 25px;
+    border-radius: 10px;
+}
+.address{
+    width: 360px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+
+.apartment{
+    width: 360px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+
+.country{
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+
+.city{
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 5px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.zipcode{
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 5px;
+    margin-top: 20px;
+}
+
+.checkbox{
+    margin-left: 25px;
+    margin-top: 18px;
+}
+
+label{
+    color: white;
+}
+
+.paypal{
+    width: 170px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 13px;
+    margin-right: 25px;
+    margin-top: 20px;
+    background-color: black;
+}
+.cash{
+    width: 170px;
+    height: 30px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+.cardholdername{
+    width: 360px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.cardnumber{
+    width: 360px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 20px;
+}
+.month{
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 5px;
+    margin-top: 20px;
+}
+.year{
+    width: 110px;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 8px;
+    margin-right: 5px;
+    margin-top: 20px;
+}
+.cvc{
+    width: 110px;
+    height: 21px;
+    border-radius: 10px;
+    margin-left: 5px;
+    margin-top: 20px;
+}
+.pay{
+    width: 370px;
+    height: 35px;
+    border-radius: 10px;
+    margin-left: 15px;
+    margin-right: 10px;
+    margin-top: 7px;
+    background-color: black;
+    color: white;
+}
+
+
+main {
+    display: flex;
+    justify-content: center; 
+    align-items: flex-start; 
+    gap: 50px; 
+    padding: 50px 20px; 
+    flex-wrap: wrap; 
+}
+
+.checkoutdiv {
+    width: 400px;
+    border-radius: 15px;
+    background-color: transparent;
+    backdrop-filter: blur(15px);
+    border: 2px solid white;
+}
+
+.korpacheckoutglavni {
+    width: 600px;
+    border-radius: 15px;
+    background-color: transparent;
+    backdrop-filter: blur(15px);
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.korpacheckout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+
+.slikakorpa {
+    width: 90px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.korpanaziv, .korpacena, .korpavelicina {
+    flex: 1 1 150px;
+    margin: 5px;
+    color: white;
+}
+
+.korpakolicina {
+    width: 60px;
+    margin: 5px;
+}
+
+.totalkorpa{
+    margin-left: 40px;
+    margin-top: 20px;
+    border-radius: 15px;
+    background-color: transparent;
+    backdrop-filter: blur(15px);
+    display: flex;
+    align-items: center;
+    border: 2px solid white;
+    height: 35px;
+    width: 125px;
+}
+
+
+@media screen and (max-width: 940px){
+    .checkoutdiv {
+        width: 100%; 
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .korpacheckoutglavni {
+        width: 100%; 
+        margin-left: 0;
+        margin-top: 20px; 
+    }
+}
+
+@media screen and (max-width: 768px){
+    .korpacheckoutglavni {
+        width: 100%; 
+        padding: 10px;
+    }
+
+    .korpacheckout {
+        flex-direction: column; 
+        align-items: flex-start;
+    }
+
+    .slikakorpa {
+        width: 70px;
+    }
+
+    .korpanaziv, .korpacena, .korpavelicina, .korpakolicina {
+        flex: none;
+        width: 100%; 
+        margin-left: 0;
+    }
+}
+
+/* LOGIN LOGIN LOGIN */
+
+.login-boxx{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.login-box{
+    position: relative;
+    max-width: 400px;
+    width: 100%;
+    min-height: 450px;
+    border-radius: 20px;
+    border: 2px solid white;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(15px);
+}
+
+.h2login{
+    text-align: center;
+    font-size: 2em;
+    color: white;
+}
+
+.input-box{
+    position: relative;
+    width: 310px;
+    margin: 30px 0;
+    border-bottom: 2px solid white;
+}
+
+.input-box label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    color: white;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-box input:focus~label,.input-box input:valid~label{
+    top: -5px;
+}
+
+.input-box input{
+    width: 100%;
+    height: 50px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: white;
+    padding: 0 35px 0 5px;
+}
+
+.input-box span{
+    position: absolute;
+    right: 8px;
+    line-height: 57px;
+}
+
+.remember-forgot{
+    margin: -15px 0 15px;
+    font-size: .9em;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.remember-forgot label input{
+    margin-right: 3px;
+}
+
+.remember-forgot a{
+    color: white;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+.button-login{
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1em;
+    color: black;
+    font-weight: 500;
+}
+
+.register-link{
+    font-size: .9em;
+    color: white;
+    text-align: center;
+    margin: 25px 0 10px;
+}
+
+.register-link p a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+    color: black;
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Pedja Golubovic">
+    <title>Naziv sajta</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+        <div class="brand">
+            <img class="img-logo" src="images/logonike.png" alt="Logo">
+        </div>
+        <div class="primary-nav">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="sale" href="sale.html">Sale!</a></li>
+            </ul>
+        </div>
+        <input  class="search-bar" type="text" placeholder="Search...">
+        <div class="actions">
+            <button class="button-cart-login"><a href="checkout.html"><img class="img-cart" src="images/cart.png" alt="Cart"></a></button>
+            <button class="button-cart-login"><a href="login.html"><img class="img-login" src="images/user.png" alt="Login"></a></button>
+        </div>
+        </div>
+    </header>
+    <main>
+        <h1 class="text-center text-white mb-4">Checkout</h1>
+        <div class="container my-5">
+        <div class="row g-4">
+        <form class="col-lg-6 col-md-12">
+            <p>Shipping information</p>
+            <div class="checkoutdiv">
+                <input class="firstname" type="text" name="first-name" id="first-name" placeholder="First name">
+                <input class="lastname" type="text" name="last-name" id="last-name" placeholder="Last name">
+                <br>
+                <input class="address" type="text" name="address" id="address" placeholder="Address">
+                <br>
+                <input class="apartment" type="text" name="apartment" id="apartment" placeholder="Apartment,suite,etc">
+                <br>
+                <select class="country">
+                    <option value="country">Country</option>
+                    <option value="serbia">Serbia</option>
+                </select>
+                <select class="city">
+                    <option value="city">City</option>
+                    <option value="Beograd">Beograd</option>
+                    <option value="Kragujevac">Kragujevac</option>
+                    <option value="Pozarevac">Pozarevac</option>
+                    <option value="Prijepolje">Prijepolje</option>
+                    <option value="Negotin">Negotin</option>
+                    <option value="Novi sad">Novi sad</option>
+                    <option value="Nis">Nis</option>
+                </select>
+                <select class="zipcode">
+                    <option value="Zipcode">Zipcode</option>
+                    <option value="11000">11000</option>
+                    <option value="34000">34000</option>
+                    <option value="12000">12000</option>
+                    <option value="31300">31300</option>
+                    <option value="19300">19300</option>
+                    <option value="21000">21000</option>
+                    <option value="18000">18000</option>
+                </select>
+                <input class="checkbox" type="checkbox" name="save-contact" value="yes" id="save-contact-information">
+                <label for="save-contact-information">Save contact information</label>
+            </div>
+            <p>Payment Information</p>
+            <div class="checkoutdiv">
+                <button class="paypal"><img src="Images/PayPal.png" alt="paypal logo" width="60"> &nbsp;</button>
+                <button class="cash" type="button">Cash</button>
+                <br>
+                <input class="cardholdername" type="text" name="cardholder-name" id="cardholder-name" placeholder="Cardholder Name">
+                <br>
+                <input class="cardnumber" type="text" name="card-number" id="card-number" placeholder="Card number">
+                <br>
+                <select class="month">
+                    <option value="month">Month</option>
+                    <option value="01">01</option>
+                    <option value="02">02</option>
+                    <option value="03">03</option>
+                    <option value="04">04</option>
+                    <option value="05">05</option>
+                    <option value="06">06</option>
+                    <option value="07">07</option>
+                    <option value="08">08</option>
+                    <option value="09">09</option>
+                    <option value="10">10</option>
+                    <option value="11">11</option>
+                    <option value="12">12</option>
+                </select>                   
+                 <select class="year">
+                    <option value="year">Year</option>
+                    <option value="2025">2025</option>
+                    <option value="2026">2026</option>
+                    <option value="2027">2027</option>
+                    <option value="2028">2028</option>
+                    <option value="2029">2029</option>
+                    <option value="2030">2030</option>                        
+                    <option value="2031">2031</option>
+                    <option value="2032">2032</option>
+                    <option value="2033">2033</option>
+                    <option value="2034">2034</option>
+                    <option value="2035">2035</option>
+                </select>
+                <input class="cvc" type="text" name="cvc" id="cvc" placeholder="CVC">
+                <br>
+                <input class="pay" type="submit" value="Pay">
+            </div>
+        </form>
+        <div class="korpacheckoutglavni col-lg-6 col-md-12">
+            <div class="korpacheckout">
+                <img class="slikakorpa" src="images/airforce.jpg" alt="air">
+                <p class="korpanaziv">NIKE AIR FORCE ZA MUŠKARCE</p>
+                <p class="korpacena">15.490 rsd</p>
+                <p class="korpavelicina">Size: 45</p>
+                <input class="korpakolicina" type="number" name="quantity" min="1" max="99">
+            </div>
+            <div class="korpacheckout">
+                <img class="slikakorpa" src="images/zelenamajica.jpg" alt="majica">
+                <p class="korpanaziv">NIKE MAJICA ZA MUŠKARCE</p>
+                <p class="korpacena">4.490 rsd</p>
+                <p class="korpavelicina">Size: L</p>
+                <input class="korpakolicina" type="number" name="quantity" min="1" max="99">
+            </div>
+            <div class="korpacheckout">
+                <img class="slikakorpa" src="images/plavidonji.jpg" alt="donjideo">
+                <p class="korpanaziv">NIKE TRENERKA ZA MUŠKARCE</p>
+                <p class="korpacena">12.990 rsd</p>
+                <p class="korpavelicina">Size: L</p>
+                <input class="korpakolicina" type="number" name="quantity" min="1" max="99">
+            </div>
+            <div class="korpacheckout">
+                <img class="slikakorpa" src="images/plavigornji.jpg" alt="gornjideo">
+                <p class="korpanaziv">NIKE DUKS ZA MUŠKARCE</p>
+                <p class="korpacena">15.490 rsd</p>
+                <p class="korpavelicina">Size: L</p>
+                <input class="korpakolicina" type="number" name="quantity" min="1" max="99">
+            </div>
+            <div class="promo-code mt-4">
+                <form id="promo-form">
+                    <input type="text" id="promo-input" class="form-control mb-2" placeholder="Add promo code">
+                    <button type="submit" class="btn btn-dark w-100">Apply</button>
+                </form>
+            </div>
+            <div class="mt-3">
+                <p class="totalkorpa">Total 48.460 rsd</p>
+            </div>
+        </div>
+        </div>
+        </div>
+    </main>
+    <footer>
+        <div class="footercontainer">
+            <div class="footer">
+                <div class="footer-heading footer1">
+                    <h2>SHOP</h2>
+                    <a href="#">Dresses</a>
+                    <a href="#">Jackets</a>
+                    <a href="#">Skirts</a>
+                    <a href="#">Shoes</a>
+                    <a href="#">Bags</a>
+                </div>
+                <div class="footer-heading footer2">
+                    <h2>INFORMATION</h2>
+                    <a href="#">About</a>
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Delivery and Return</a>
+                </div>
+                <div class="footer-heading footer3">
+                    <h2>CUSTOMERS SUPPORT</h2>
+                    <a href="#">Contact</a>
+                    <a href="#">Help</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-email-form">
+                    <h2>Join our newsletter</h2>
+                    <input type="email" placeholder="Enter your email address"
+                    id="footer-email" >
+                    <input type="submit" value="Sign Up" id="footer-email-btn">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script> 
+</body>
+</html>

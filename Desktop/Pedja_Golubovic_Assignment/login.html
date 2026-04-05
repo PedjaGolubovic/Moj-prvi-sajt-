@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Pedja Golubovic">
+    <title>Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+        <div class="brand">
+            <img class="img-logo" src="images/logonike.png" alt="Logo">
+        </div>
+        <div class="primary-nav">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="sale" href="sale.html">Sale!</a></li>
+            </ul>
+        </div>
+        <input  class="search-bar" type="text" placeholder="Search...">
+        <div class="actions">
+            <button class="button-cart-login"><a href="checkout.html"><img class="img-cart" src="images/cart.png" alt="Cart"></a></button>
+            <button class="button-cart-login"><a href="login.html"><img class="img-login" src="images/user.png" alt="Login"></a></button>
+        </div>
+        </div>
+    </header>
+    <div class="container">
+    <div class="login-boxx">
+    <div class="login-box">
+        <form>
+            <h2 class="h2login">Login</h2>
+                <div class="input-box">
+                    <span><img src="Images/mail.png" alt="email"></span>
+                    <input type="text" id="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <span><img src="Images/padlock.png" alt="password"></span>
+                    <input type="password" id="password" required>
+                    <label>Password</label>
+                </div>
+                <div class="remember-forgot">
+                    <label><input type="checkbox">Remember Me</label>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button class="button-login btn" type="submit">Login</button>
+                <div class="register-link">
+                    <p>Don't have an account?<a href="#">Register</a></p>
+                </div>
+        </form>
+    </div>
+    </div>
+    </div>
+    <footer>
+        <div class="footercontainer">
+            <div class="footer">
+                <div class="footer-heading footer1">
+                    <h2>SHOP</h2>
+                    <a href="#">Dresses</a>
+                    <a href="#">Jackets</a>
+                    <a href="#">Skirts</a>
+                    <a href="#">Shoes</a>
+                    <a href="#">Bags</a>
+                </div>
+                <div class="footer-heading footer2">
+                    <h2>INFORMATION</h2>
+                    <a href="#">About</a>
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Delivery and Return</a>
+                </div>
+                <div class="footer-heading footer3">
+                    <h2>CUSTOMERS SUPPORT</h2>
+                    <a href="#">Contact</a>
+                    <a href="#">Help</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-email-form">
+                    <h2>Join our newsletter</h2>
+                    <input type="email" placeholder="Enter your email address"
+                    id="footer-email" >
+                    <input type="submit" value="Sign Up" id="footer-email-btn">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script> 
+</body>
+</html>

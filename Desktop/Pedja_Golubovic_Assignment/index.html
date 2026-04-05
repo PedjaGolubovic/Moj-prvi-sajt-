@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Pedja Golubovic">
+    <title>Nike zone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+        <div class="brand">
+            <img class="img-logo" src="images/logonike.png" alt="Logo">
+        </div>
+        <div class="primary-nav">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="sale" href="sale.html">Sale!</a></li>
+            </ul>
+        </div>
+        <input  class="search-bar" type="text" placeholder="Search...">
+        <div class="actions">
+            <button class="button-cart-login" onclick="prikaziIznos()">
+                <img class="img-cart" src="images/cart.png" alt="Cart">
+            </button>
+            <button class="button-cart-login"><a href="login.html"><img class="img-login" src="images/user.png" alt="Login"></a></button>
+        </div>
+        </div>
+    </header>
+    <main class="pagecontent container-fluid">
+    <div class="row">
+    <aside class="sidebar col-lg-2 col-md-3">
+    <h2>Filters</h2>
+    <br><br>
+    <ol>
+        <li class="lifilter">Price
+            <ul>
+                <li><input type="checkbox" name="nike" value="yes" id="price1">
+                <label for="price1">1-5.999 rsd</label></li>
+                <li><input type="checkbox" name="nike" value="yes" id="price2">
+                <label for="price2">6.000-9.999 rsd</label></li>
+                <li><input type="checkbox" name="nike" value="yes" id="price3">
+                <label for="price3">10.000-15.999 rsd</label></li>
+                <li><input type="checkbox" name="nike" value="yes" id="price4">
+                <label for="price4">16.000-19.999 rsd</label></li>
+            </ul>
+        </li><br><br>
+        <li class="lifilter">Categories
+            <ul>
+                <li><input type="checkbox" name="nike" value="yes" id="clothes1">
+                <label for="clothes1">Donji delovi</label></li>
+                <li><input type="checkbox" name="nike" value="yes" id="clothes2">
+                <label for="clothes2">Gornji delovi</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="clothes3">
+                <label for="clothes3">Majice</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="clothes4">
+                <label for="clothes4">Patike</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="clothes5">
+                <label for="clothes5">Papuce</label></li>
+            </ul>
+        </li><br><br>
+        <li class="lifilter">Color
+            <ul>
+                <li><input type="checkbox" name="nike" value="yes" id="color1">
+                <label for="color1">Crna</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="color2">
+                <label for="color2">Bela</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="color3">
+                <label for="color3">Plava</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="color4">
+                <label for="color4">Siva</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="color5">
+                <label for="color5">Crvena</label></li><br>
+                <li><input type="checkbox" name="nike" value="yes" id="color6">
+                <label for="color6">Zelena</label></li><br>
+            </ul>
+        </li><br><br>
+        <li class="lifilter">Other</li>
+    </ol>
+    <button class="buttonfilters">Apply Filters</button>
+    </aside>
+    <div class="slikemainpage col-lg-10 col-md-9">
+        <div class="row g-4">
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">        
+        <img class="slikavelicina" src="images/kremdonji.jpg" alt="kremdonjideo">
+        <p>NIKE TRENERKA ZA MUŠKARCE</p>
+        <p>12.990 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(12990)">Add to Cart</button>
+    </div>
+    </div>
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/kremgornji.jpg" alt="kremgornjideo">
+        <p>NIKE DUKS ZA MUŠKARCE</p>
+        <p>15.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(15490)">Add to Cart</button>
+    </div>
+    </div>
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/zelenidonji.jpg" alt="zelenidonjideo">
+        <p>NIKE TRENERKA ZA MUŠKARCE</p>
+        <p>12.990 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(12990)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/zelenigornji.jpg" alt="zelenigornjideo">
+        <p>NIKE DUKS ZA MUŠKARCE</p>
+        <p>15.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(15490)">Add to Cart</button>
+    </div>
+    </div>
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/plavidonji.jpg" alt="plavidonjideo">
+        <p>NIKE TRENERKA ZA MUŠKARCE</p>
+        <p>12.990 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(12990)">Add to Cart</button>
+    </div>
+    </div>
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/plavigornji.jpg" alt="plavigornjideo">
+        <p>NIKE DUKS ZA MUŠKARCE</p>
+        <p>15.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(15490)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/airforce.jpg" alt="airforce">
+        <p>NIKE AIR FORCE ZA MUŠKARCE</p>
+        <p>15.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(15490)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/airmax90.jpg" alt="airmax90">
+        <p>NIKE AIR MAX 90 ZA MUŠKARCE</p>
+        <p>19.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(19490)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/nikecalm.jpg" alt="nikecalm">
+        <p>NIKE PAPUCE ZA MUŠKARCE</p>
+        <p>6.590 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(6590)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/belamajica.jpg" alt="belamajica">
+        <p>NIKE MAJICA ZA MUŠKARCE</p>
+        <p>3.290 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(3290)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/zelenamajica.jpg" alt="zelenamajica">
+        <p>NIKE MAJICA ZA MUŠKARCE</p>
+        <p>4.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(4490)">Add to Cart</button>
+    </div>
+    </div> 
+    <div class="col-xl-3 col-lg-4 col-md-6 col-12">
+    <div class="product-card">
+        <img class="slikavelicina" src="images/sivamajica.jpg" alt="sivamajica">
+        <p>NIKE MAJICA ZA MUŠKARCE</p>
+        <p>3.490 rsd</p>
+        <button class="slikabutton" onclick="dodajNaIznos(3490)">Add to Cart</button>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </main>
+    <footer>
+        <div class="footercontainer">
+            <div class="footer">
+                <div class="footer-heading footer1">
+                    <h2>SHOP</h2>
+                    <a href="#">Dresses</a>
+                    <a href="#">Jackets</a>
+                    <a href="#">Skirts</a>
+                    <a href="#">Shoes</a>
+                    <a href="#">Bags</a>
+                </div>
+                <div class="footer-heading footer2">
+                    <h2>INFORMATION</h2>
+                    <a href="#">About</a>
+                    <a href="#">Terms and Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Delivery and Return</a>
+                </div>
+                <div class="footer-heading footer3">
+                    <h2>CUSTOMERS SUPPORT</h2>
+                    <a href="#">Contact</a>
+                    <a href="#">Help</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-email-form">
+                    <h2>Join our newsletter</h2>
+                    <input type="email" placeholder="Enter your email address"
+                    id="footer-email" >
+                    <input type="submit" value="Sign Up" id="footer-email-btn">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script> 
+</body>
+</html>
